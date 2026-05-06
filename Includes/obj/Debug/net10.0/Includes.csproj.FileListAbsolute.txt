@@ -1,0 +1,12 @@
+C:\Users\NjabuloMagagula\Desktop\software-engineering\personal\projects\MyDesk\Includes\bin\Debug\net10.0\Includes.deps.json
+C:\Users\NjabuloMagagula\Desktop\software-engineering\personal\projects\MyDesk\Includes\bin\Debug\net10.0\Includes.dll
+C:\Users\NjabuloMagagula\Desktop\software-engineering\personal\projects\MyDesk\Includes\bin\Debug\net10.0\Includes.pdb
+C:\Users\NjabuloMagagula\Desktop\software-engineering\personal\projects\MyDesk\Includes\obj\Debug\net10.0\Includes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NjabuloMagagula\Desktop\software-engineering\personal\projects\MyDesk\Includes\obj\Debug\net10.0\Includes.AssemblyInfoInputs.cache
+C:\Users\NjabuloMagagula\Desktop\software-engineering\personal\projects\MyDesk\Includes\obj\Debug\net10.0\Includes.AssemblyInfo.cs
+C:\Users\NjabuloMagagula\Desktop\software-engineering\personal\projects\MyDesk\Includes\obj\Debug\net10.0\Includes.csproj.CoreCompileInputs.cache
+C:\Users\NjabuloMagagula\Desktop\software-engineering\personal\projects\MyDesk\Includes\obj\Debug\net10.0\Includes.sourcelink.json
+C:\Users\NjabuloMagagula\Desktop\software-engineering\personal\projects\MyDesk\Includes\obj\Debug\net10.0\Includes.dll
+C:\Users\NjabuloMagagula\Desktop\software-engineering\personal\projects\MyDesk\Includes\obj\Debug\net10.0\refint\Includes.dll
+C:\Users\NjabuloMagagula\Desktop\software-engineering\personal\projects\MyDesk\Includes\obj\Debug\net10.0\Includes.pdb
+C:\Users\NjabuloMagagula\Desktop\software-engineering\personal\projects\MyDesk\Includes\obj\Debug\net10.0\ref\Includes.dll
